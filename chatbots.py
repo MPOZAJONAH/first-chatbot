@@ -13,7 +13,15 @@ pairs = [
     ],
    [
         r"How are you?",
-        ["Am all good and you?"]
+        ["Am all good, thank you!", "I'm just a bot, but I'm functioning perfectly!"]
+    ],
+    [
+        r"sorry(.*)",
+        ["It's okay.", "No worries.", "That's alright."]
+    ],
+    [
+        r"I'm(.*) doing good",
+        ["that's great to hear!", "Nice!"]
     ],
    [
         r"quit|bye",
